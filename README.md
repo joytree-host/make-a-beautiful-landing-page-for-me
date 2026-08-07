@@ -15,25 +15,37 @@ Built with pure HTML, CSS, and vanilla JavaScript — no frameworks, no build st
 - **FAQ** — accessible accordion (single-open)
 - **CTA section** — working email capture form with success state
 - **Footer** — full multi-column footer with social icons
+- **Authentication** — beautiful sign up (`signup.html`) and sign in (`login.html`) pages with client-side account storage (localStorage), validation, password strength meter, show/hide password, and social sign-in buttons
+- **Dashboard** — a full-featured, responsive workspace dashboard (`dashboard.html`) shown after logging in, with stat cards, animated charts, project list, activity feed, and a user menu with sign-out
 
-## 🎨 Design highlights
+## 🔐 How authentication works
 
-- Dark, modern aesthetic with a purple → cyan → mint gradient palette
-- Custom fonts: **Sora** (display) + **Inter** (body) via Google Fonts
-- Scroll-reveal animations using `IntersectionObserver`
-- Sticky navbar that gains a frosted-glass effect on scroll
-- Fully responsive (desktop → tablet → mobile) with a hamburger mobile menu
-- Respects `prefers-reduced-motion`
+This is a fully client-side demo — no backend required.
+
+- Accounts are stored in `localStorage` under the `nebula_users` key.
+- The logged-in session is stored under `nebula_session`.
+- Signing up creates an account and redirects to the dashboard.
+- Signing in validates the email/password against stored accounts and redirects to the dashboard.
+- The dashboard redirects to `login.html` if no session exists; the sign-out button clears the session.
+- "Sign in" / "Get started" buttons throughout the landing page link to the auth pages.
+- The CTA form pre-fills the email on the signup page.
 
 ## 📁 Project structure
 
 ```
 .
-├── index.html          # All page markup
+├── index.html          # Landing page markup
+├── login.html          # Sign in page
+├── signup.html         # Create account page
+├── dashboard.html      # Workspace dashboard (after login/signup)
 ├── css/
-│   └── styles.css      # Full design system & responsive styles
+│   ├── styles.css      # Landing page design system & responsive styles
+│   ├── auth.css        # Auth pages (login / signup)
+│   └── dashboard.css   # Dashboard layout & components
 ├── js/
-│   └── script.js       # Interactivity (nav, menu, animations, pricing, FAQ, form)
+│   ├── script.js       # Landing page interactivity
+│   ├── auth.js         # Login / signup logic
+│   └── dashboard.js    # Dashboard logic (guard, charts, menu, logout)
 └── README.md
 ```
 

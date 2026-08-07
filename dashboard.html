@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Nebula</title>
+  <meta name="description" content="Your Nebula workspace dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body class="dash-page">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <a href="index.html" class="brand sidebar-brand">
+      <span class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" />
+        </svg>
+      </span>
+      <span class="brand-name">Nebula</span>
+    </a>
+
+    <nav class="side-nav" aria-label="Dashboard navigation">
+      <p class="side-label">Main</p>
+      <a href="#" class="side-link active">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        Overview
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        My Team
+        <span class="side-badge">5</span>
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Projects
+        <span class="side-badge accent">12</span>
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+        Activity
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7" rx="1"/><rect x="12" y="6" width="3" height="11" rx="1"/><rect x="17" y="8" width="3" height="9" rx="1"/></svg>
+        Analytics
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Security
+      </a>
+
+      <p class="side-label">Workspace</p>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        Docs
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        Meetings
+      </a>
+      <a href="#" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        Messages
+        <span class="side-badge">3</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a href="index.html" class="side-link">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h13"/><path d="m8 7 5 5-5 5"/><path d="M20 3v18"/></svg>
+        Back to site
+      </a>
+    </div>
+  </aside>
+
+  <!-- Mobile topbar -->
+  <header class="dash-topbar">
+    <button class="menu-toggle open" id="dashMenuToggle" aria-label="Toggle sidebar" aria-expanded="true">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html" class="brand">
+      <span class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" />
+        </svg>
+      </span>
+      <span class="brand-name">Nebula</span>
+    </a>
+  </header>
+  <div class="dash-scrim" id="dashScrim"></div>
+
+  <!-- Main content -->
+  <main class="dash-main">
+    <!-- Top bar -->
+    <header class="dash-header">
+      <div class="dash-header-left">
+        <h1>Welcome back, <span id="dashGreetingName">there</span> 👋</h1>
+        <p id="dashSubtext">Here's what's happening across your workspace today.</p>
+      </div>
+      <div class="dash-header-actions">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" placeholder="Search…" aria-label="Search workspace" />
+          <kbd>⌘K</kbd>
+        </div>
+        <button class="icon-btn" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          <span class="notif-dot"></span>
+        </button>
+        <a href="index.html" class="icon-btn home-icon" aria-label="Back to home">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h13"/><path d="m8 7 5 5-5 5"/><path d="M20 3v18"/></svg>
+        </a>
+        <div class="user-menu" id="userMenu">
+          <button class="user-chip" id="userChip" aria-expanded="false" aria-haspopup="true">
+            <span class="avatar" id="userAvatar">U</span>
+            <span class="user-chip-text">
+              <strong id="userName">User</strong>
+              <small id="userEmail">user@email.com</small>
+            </span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="user-dropdown" id="userDropdown" hidden>
+            <div class="dropdown-head">
+              <span class="avatar large" id="userAvatar2">U</span>
+              <div>
+                <strong id="userName2">User</strong>
+                <small id="userEmail2">user@email.com</small>
+              </div>
+            </div>
+            <a href="#" class="dropdown-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Profile settings</a>
+            <a href="#" class="dropdown-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Security</a>
+            <a href="#" class="dropdown-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.09a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> Preferences</a>
+            <div class="dropdown-sep"></div>
+            <button class="dropdown-link danger" id="logoutBtn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>
+              Sign out
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stat cards -->
+    <section class="stat-cards" aria-label="Key metrics">
+      <div class="stat-card">
+        <div class="stat-card-top">
+          <span class="stat-card-icon purple"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          <span class="trend up">+12%</span>
+        </div>
+        <p class="stat-value" id="statTasks">0</p>
+        <p class="stat-trend-label">Tasks completed this week</p>
+        <div class="mini-bars">
+          <span style="height:40%"></span><span style="height:65%"></span><span style="height:50%"></span><span style="height:80%"></span><span style="height:60%"></span><span style="height:90%"></span><span style="height:75%"></span>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card-top">
+          <span class="stat-card-icon cyan"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span class="trend up">+3</span>
+        </div>
+        <p class="stat-value" id="statMembers">0</p>
+        <p class="stat-trend-label">Active team members</p>
+        <div class="avatar-stack">
+          <span class="avatar" style="--c:#6c5ce7">A</span>
+          <span class="avatar" style="--c:#00b894">B</span>
+          <span class="avatar" style="--c:#e17055">C</span>
+          <span class="avatar" style="--c:#0984e3">D</span>
+          <span class="avatar" style="--c:#fdcb6e">E</span>
+          <span class="avatar more">+5</span>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card-top">
+          <span class="stat-card-icon green"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <span class="trend up">+8%</span>
+        </div>
+        <p class="stat-value" id="statProjects">0</p>
+        <p class="stat-trend-label">Active projects</p>
+        <div class="progress"><span style="width: 72%"></span></div>
+        <p class="stat-sub">Completed <strong>72%</strong> on track</p>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card-top">
+          <span class="stat-card-icon orange"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+          <span class="trend up">+18%</span>
+        </div>
+        <p class="stat-value" id="statVelocity">0</p>
+        <p class="stat-trend-label">Weekly velocity</p>
+        <div class="velocity-row">
+          <span class="velocity-dot" style="--d:#6c5ce7"></span>
+          <span class="velocity-dot" style="--d:#4ec9ff"></span>
+          <span class="velocity-dot" style="--d:#00d9a6"></span>
+          <span class="velocity-dot" style="--d:#fdcb6e"></span>
+          <span class="velocity-dot" style="--d:#fd79a8"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charts row -->
+    <section class="charts-row">
+      <div class="panel chart-panel">
+        <div class="panel-head">
+          <div>
+            <h3>Productivity overview</h3>
+            <p>Tasks completed per day over the last two weeks</p>
+          </div>
+          <div class="seg-toggle">
+            <button class="active">Tasks</button>
+            <button>Hours</button>
+          </div>
+        </div>
+        <div class="line-chart" id="lineChart" aria-label="Bar chart of tasks completed per day">
+          <!-- bars injected by JS -->
+        </div>
+        <div class="chart-legend">
+          <span><i class="legend-dot" style="--c:#8a7bff"></i> Completed</span>
+          <span><i class="legend-dot" style="--c:#4ec9ff"></i> In progress</span>
+        </div>
+      </div>
+
+      <div class="panel donut-panel">
+        <div class="panel-head">
+          <div>
+            <h3>Project distribution</h3>
+            <p>Effort by category this month</p>
+          </div>
+        </div>
+        <div class="donut-wrap">
+          <div class="donut" id="donutChart">
+            <div class="donut-center">
+              <strong id="donutTotal">100%</strong>
+              <small>allocated</small>
+            </div>
+          </div>
+          <ul class="donut-legend">
+            <li><i style="--c:#8a7bff"></i> Development <span>42%</span></li>
+            <li><i style="--c:#4ec9ff"></i> Design <span>26%</span></li>
+            <li><i style="--c:#00d9a6"></i> Marketing <span>19%</span></li>
+            <li><i style="--c:#fdcb6e"></i> Ops <span>13%</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & activity -->
+    <section class="bottom-row">
+      <div class="panel projects-panel">
+        <div class="panel-head">
+          <div>
+            <h3>Recent projects</h3>
+            <p>Your most active workspaces</p>
+          </div>
+          <a href="#" class="text-link">View all →</a>
+        </div>
+        <div class="project-list">
+          <div class="project-item">
+            <span class="project-avatar" style="--c:#6c5ce7">N</span>
+            <div class="project-info">
+              <strong>Nebula Website Redesign</strong>
+              <small>Design · Updated 2h ago</small>
+            </div>
+            <div class="project-progress"><span style="width:82%"></span></div>
+            <span class="project-pct">82%</span>
+            <span class="status-pill green">On track</span>
+          </div>
+          <div class="project-item">
+            <span class="project-avatar" style="--c:#00d9a6">M</span>
+            <div class="project-info">
+              <strong>Mobile App v2.0</strong>
+              <small>Engineering · Updated yesterday</small>
+            </div>
+            <div class="project-progress"><span style="width:54%"></span></div>
+            <span class="project-pct">54%</span>
+            <span class="status-pill amber">In progress</span>
+          </div>
+          <div class="project-item">
+            <span class="project-avatar" style="--c:#4ec9ff">C</span>
+            <div class="project-info">
+              <strong>Customer Onboarding</strong>
+              <small>Marketing · Updated 3d ago</small>
+            </div>
+            <div class="project-progress"><span style="width:100%"></span></div>
+            <span class="project-pct">100%</span>
+            <span class="status-pill green">Completed</span>
+          </div>
+          <div class="project-item">
+            <span class="project-avatar" style="--c:#fdcb6e">S</span>
+            <div class="project-info">
+              <strong>Sales Pipeline Revamp</strong>
+              <small>Operations · Updated 5d ago</small>
+            </div>
+            <div class="project-progress"><span style="width:31%"></span></div>
+            <span class="project-pct">31%</span>
+            <span class="status-pill red">At risk</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel activity-panel">
+        <div class="panel-head">
+          <div>
+            <h3>Recent activity</h3>
+            <p>What's happening in your workspace</p>
+          </div>
+        </div>
+        <div class="activity-list">
+          <div class="activity-item">
+            <span class="activity-avatar" style="--c:#6c5ce7">S</span>
+            <p><strong>Sarah Chen</strong> completed <strong>“Design system v3”</strong><small>2 hours ago</small></p>
+          </div>
+          <div class="activity-item">
+            <span class="activity-avatar" style="--c:#00b894">M</span>
+            <p><strong>Marcus Rivera</strong> left a comment on <strong>“API gateway”</strong><small>5 hours ago</small></p>
+          </div>
+          <div class="activity-item">
+            <span class="activity-avatar" style="--c:#e17055">A</span>
+            <p><strong>Amina Okafor</strong> added <strong>3 new tasks</strong><small>yesterday</small></p>
+          </div>
+          <div class="activity-item">
+            <span class="activity-avatar" style="--c:#0984e3">L</span>
+            <p><strong>Leo Park</strong> joined the <strong>“Mobile App”</strong> project<small>yesterday</small></p>
+          </div>
+        </div>
+        <a href="#" class="text-link activity-link">View full activity →</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
