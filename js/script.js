@@ -145,11 +145,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const email = ctaForm.querySelector('input[type="email"]');
 
     if (email && email.value && email.checkValidity()) {
-      ctaForm.style.display = "none";
-      ctaSuccess.hidden = false;
-      setTimeout(() => {
-        ctaSuccess.style.opacity = "1";
-      }, 50);
+      // Send users to sign up with their email pre-filled.
+      window.location.href = "signup.html?email=" + encodeURIComponent(email.value.trim());
     } else {
       email.reportValidity();
     }
